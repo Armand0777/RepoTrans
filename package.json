@@ -9,5 +9,9 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "react-router-dom": "^7.9.4",
+    "styled-components": "^6.1.19"
+  }
 }
